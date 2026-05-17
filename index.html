@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream IELTS Visa Roorkee | Best Study Abroad Consultants</title>
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #1e293b;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .navbar {
+      background: #0f172a;
+      color: white;
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    .nav-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .logo h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .logo p {
+      font-size: 0.75rem;
+      color: #94a3b8;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #38bdf8;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 24px;
+      opacity: 0.9;
+    }
+    .btn-primary {
+      background: #f59e0b;
+      color: #0f172a;
+      padding: 12px 32px;
+      border-radius: 40px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+      transition: 0.2s;
+    }
+    .btn-primary:hover {
+      background: #fbbf24;
+      transform: scale(1.02);
+    }
+
+    /* Section styling */
+    section {
+      padding: 70px 0;
+    }
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 48px;
+      color: #0f172a;
+    }
+    .section-title span {
+      color: #f59e0b;
+    }
+
+    /* Services grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+    }
+    .service-card {
+      background: #f8fafc;
+      padding: 32px 24px;
+      border-radius: 24px;
+      text-align: center;
+      transition: 0.2s;
+      border: 1px solid #e2e8f0;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1);
+      border-color: #f59e0b;
+    }
+    .service-card i {
+      font-size: 2.5rem;
+      color: #f59e0b;
+      margin-bottom: 20px;
+    }
+    .service-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    /* Achievers (no external images – clean placeholder with initials) */
+    .achievers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .achiever-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      transition: 0.2s;
+      border: 1px solid #eef2ff;
+    }
+    .achiever-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 25px -12px rgba(0,0,0,0.1);
+    }
+    .avatar-placeholder {
+      background: linear-gradient(145deg, #1e293b, #0f172a);
+      height: 240px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 4rem;
+      font-weight: 700;
+    }
+    .achiever-card h3 {
+      margin: 16px 20px 6px;
+      font-size: 1.3rem;
+    }
+    .achiever-card p {
+      margin: 0 20px 16px;
+      color: #475569;
+    }
+    .country-tag {
+      display: inline-block;
+      background: #e0f2fe;
+      padding: 4px 14px;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin: 0 20px 20px;
+    }
+
+    /* Table */
+    .table-wrapper {
+      overflow-x: auto;
+      background: #f8fafc;
+      border-radius: 24px;
+      padding: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 20px;
+    }
+    th, td {
+      padding: 16px 20px;
+      text-align: left;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 600;
+      color: #0f172a;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Testimonials */
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .testimonial {
+      background: #fefce8;
+      padding: 24px;
+      border-radius: 24px;
+      border-left: 6px solid #f59e0b;
+    }
+    .testimonial i {
+      color: #f59e0b;
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+    .testimonial p {
+      font-style: italic;
+      margin: 12px 0;
+    }
+
+    /* Why choose us */
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      background: #f0f9ff;
+      border-radius: 48px;
+      padding: 48px 24px;
+    }
+    .feature {
+      text-align: center;
+      flex: 1;
+      min-width: 180px;
+    }
+    .feature i {
+      font-size: 2rem;
+      color: #f59e0b;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .contact-details p {
+      margin: 18px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .contact-details i {
+      width: 32px;
+      color: #f59e0b;
+      font-size: 1.3rem;
+    }
+    .map iframe {
+      width: 100%;
+      height: 280px;
+      border-radius: 24px;
+      border: 0;
+    }
+
+    /* Floating WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #25D366;
+      color: white;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      z-index: 999;
+      transition: 0.2s;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.05);
+      background: #20b358;
+    }
+
+    /* Back to top */
+    .back-to-top {
+      position: fixed;
+      bottom: 100px;
+      right: 24px;
+      background: #0f172a;
+      color: white;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.2s;
+      z-index: 999;
+    }
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 40px 0 24px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 2rem; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .nav-flex { flex-direction: column; }
+      .nav-links { justify-content: center; }
+      .section-title { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<div class="navbar">
+  <div class="container nav-flex">
+    <div class="logo">
+      <h1>🌟 DREAM IELTS VISA</h1>
+      <p>Roorkee | Study Abroad Experts</p>
+    </div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#achievers">Achievers</a>
+      <a href="#plans">Country Plans</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</div>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="container">
+    <h2>Your Global Future Starts Here</h2>
+    <p>🇨🇦 Canada | 🇬🇧 UK | 🇦🇺 Australia | 🇺🇸 USA | 🇩🇪 Germany</p>
+    <p>Free counseling • IELTS coaching • Visa success • Scholarships</p>
+    <a href="#contact" class="btn-primary">📞 Get Free Consultation</a>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">What We Offer <span>✨</span></h2>
+    <div class="services-grid">
+      <div class="service-card"><i class="fas fa-chalkboard-user"></i><h3>IELTS / PTE Coaching</h3><p>Expert trainers, mock tests, flexible batches.</p></div>
+      <div class="service-card"><i class="fas fa-graduation-cap"></i><h3>University Selection</h3><p>Personalized shortlisting for your budget & profile.</p></div>
+      <div class="service-card"><i class="fas fa-passport"></i><h3>Visa Filing</h3><p>End-to-end documentation, interview prep.</p></div>
+      <div class="service-card"><i class="fas fa-hand-holding-usd"></i><h3>Scholarship Guidance</h3><p>Find & apply for merit-based/financial aid.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Achievers (no external images – using initials placeholder) -->
+<section id="achievers">
+  <div class="container">
+    <h2 class="section-title">🏆 Our Successful Achievers</h2>
+    <div class="achievers-grid" id="achieversGrid"></div>
+    <p class="update-hint" style="margin-top: 24px; text-align:center; background:#fef9c3; padding:8px; border-radius:30px;">⭐ To add real photos: replace `avatarPlaceholder` function in JS or add image URL in the `achievers` array.</p>
+  </div>
+</section>
+
+<!-- Study Plans Table -->
+<section id="plans">
+  <div class="container">
+    <h2 class="section-title">📅 Country-wise Intakes & Deadlines</h2>
+    <div class="table-wrapper">
+      <table id="plansTable">
+        <thead><tr><th>Country</th><th>Next Intake</th><th>Scholarship Deadline</th><th>Special Notes</th></tr></thead>
+        <tbody id="plansBody"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section>
+  <div class="container">
+    <div class="features">
+      <div class="feature"><i class="fas fa-trophy"></i><h3>95% Visa Success</h3><p>Trusted track record</p></div>
+      <div class="feature"><i class="fas fa-clock"></i><h3>10+ Years Experience</h3><p>In study abroad domain</p></div>
+      <div class="feature"><i class="fas fa-globe"></i><h3>500+ Students Placed</h3><p>Across top universities</p></div>
+      <div class="feature"><i class="fas fa-rupee-sign"></i><h3>Zero Counseling Fee</h3><p>Absolutely free guidance</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials">
+  <div class="container">
+    <h2 class="section-title">What Students Say 💬</h2>
+    <div class="testimonial-grid" id="testimonialsGrid"></div>
+  </div>
+</section>
+
+<!-- Contact & Map -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">📞 Get In Touch</h2>
+    <div class="contact-grid">
+      <div class="contact-details">
+        <p><i class="fas fa-map-marker-alt"></i> Dream IELTS Visa, Near Krishna Colony, Haridwar Road, Roorkee - 247667</p>
+        <p><i class="fas fa-phone-alt"></i> +91 99999 88888 (Call / WhatsApp)</p>
+        <p><i class="fas fa-envelope"></i> dreamieltsroorkee@gmail.com</p>
+        <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/dreamieltsvisaroorkee" target="_blank">@dreamieltsvisaroorkee</a></p>
+        <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/919999988888" target="_blank">Chat on WhatsApp</a></p>
+      </div>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=Roorkee%2C%20Uttarakhand&t=&z=14&ie=UTF8&iwloc=&output=embed" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Dream IELTS Visa Roorkee | Study Abroad Consultants</p>
+    <p style="margin-top: 10px;">Your Bridge to Global Education</p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp & Back to Top -->
+<a href="https://wa.me/919999988888" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+<script>
+  // --------------------------------------------------------------
+  // 1. ACHIEVERS DATA – EDIT THIS ARRAY (add/remove students)
+  //    Use 'img' if you have real image URL, otherwise placeholder will show initials.
+  // --------------------------------------------------------------
+  const achievers = [
+    { name: "Priyanka Sharma", country: "Canada", img: "" },
+    { name: "Rahul Verma", country: "United Kingdom", img: "" },
+    { name: "Anjali Nautiyal", country: "Australia", img: "" },
+    { name: "Kunal Rathi", country: "USA", img: "" },
+    { name: "Simran Kaur", country: "Canada", img: "" },
+    { name: "Mohit Bhardwaj", country: "Germany", img: "" }
+  ];
+
+  // Helper to get initials for placeholder
+  function getInitials(name) {
+    return name.split(' ').map(n => n[0]).join('').toUpperCase().slice(0, 2);
+  }
+
+  // Render Achievers
+  function renderAchievers() {
+    const grid = document.getElementById("achieversGrid");
+    if (!grid) return;
+    grid.innerHTML = "";
+    achievers.forEach(ach => {
+      const card = document.createElement("div");
+      card.className = "achiever-card";
+      // If image URL provided, use it; else create gradient div with initials
+      let mediaHtml = "";
+      if (ach.img && ach.img.trim() !== "") {
+        mediaHtml = `<img src="${ach.img}" alt="${ach.name}" style="width:100%; height:240px; object-fit:cover;">`;
+      } else {
+        mediaHtml = `<div class="avatar-placeholder">${getInitials(ach.name)}</div>`;
+      }
+      card.innerHTML = `
+        ${mediaHtml}
+        <h3>${ach.name}</h3>
+        <p class="country-tag">${ach.country} ✔️ Visa Approved</p>
+      `;
+      grid.appendChild(card);
+    });
+    if (achievers.length === 0) grid.innerHTML = "<p style='text-align:center'>Add your first achiever in the achievers array</p>";
+  }
+
+  // --------------------------------------------------------------
+  // 2. STUDY PLANS – EDIT THIS ARRAY (update deadlines, add rows)
+  // --------------------------------------------------------------
+  const studyPlans = [
+    { country: "Canada", intake: "Sept 2026", deadline: "June 30, 2026", note: "SDS stream | Free profile evaluation" },
+    { country: "United Kingdom", intake: "Sept 2026", deadline: "July 15, 2026", note: "Scholarships available for May 2026" },
+    { country: "Australia", intake: "Feb 2027", deadline: "Aug 30, 2026", note: "Post-study work visa 3-5 years" },
+    { country: "USA", intake: "Jan 2027", deadline: "Sep 15, 2026", note: "GRE waiver for many unis" },
+    { country: "Germany", intake: "Oct 2026", deadline: "Aug 15, 2026", note: "No tuition fees in public unis" }
+  ];
+
+  function renderPlans() {
+    const tbody = document.getElementById("plansBody");
+    if (!tbody) return;
+    tbody.innerHTML = "";
+    studyPlans.forEach(plan => {
+      const row = document.createElement("tr");
+      row.innerHTML = `
+        <td><strong>${plan.country}</strong></td>
+        <td>${plan.intake}</td>
+        <td>${plan.deadline}</td>
+        <td>${plan.note}</td>
+      `;
+      tbody.appendChild(row);
+    });
+  }
+
+  // --------------------------------------------------------------
+  // 3. TESTIMONIALS – EDIT THIS ARRAY (add student reviews)
+  // --------------------------------------------------------------
+  const testimonials = [
+    { name: "Ritu Tomar", text: "Dream IELTS Visa helped me get my Canada visa in just 2 months. Very supportive team!", country: "Canada" },
+    { name: "Amit Negi", text: "They guided me for UK scholarships – saved lakhs in tuition fees. Highly recommended!", country: "UK" },
+    { name: "Neha Bisht", text: "Professional counseling, honest advice. Got admission in Australia with scholarship.", country: "Australia" }
+  ];
+
+  function renderTestimonials() {
+    const container = document.getElementById("testimonialsGrid");
+    if (!container) return;
+    container.innerHTML = "";
+    testimonials.forEach(t => {
+      const div = document.createElement("div");
+      div.className = "testimonial";
+      div.innerHTML = `<i class="fas fa-quote-left"></i><p>"${t.text}"</p><strong>— ${t.name} (${t.country})</strong>`;
+      container.appendChild(div);
+    });
+  }
+
+  // Back to top button logic
+  function setupBackToTop() {
+    const btn = document.getElementById("backToTop");
+    if (!btn) return;
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 400) btn.classList.add("show");
+      else btn.classList.remove("show");
+    });
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  // Initialize all
+  renderAchievers();
+  renderPlans();
+  renderTestimonials();
+  setupBackToTop();
+</script>
+
+<!-- Additional note for beginner -->
+<div style="display:none;">Easy update: find arrays 'achievers', 'studyPlans', 'testimonials' inside script tag and modify.</div>
+</body>
+</html>
